@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 interface ProdutoCotacao {
   id: string;
@@ -1041,6 +1042,7 @@ export default function App() {
           </a>
         </p>
       </footer>
+      <Analytics />
     </div>
   );
 }
